@@ -26,6 +26,7 @@ import javax.inject.Singleton
 @Module
 @InstallIn(SingletonComponent::class)
 class NetworkModule {
+    /** Replace this with YOUR_THEMOVIEDB_API_KEY */
     private val apiKey = "f277e6dc5aacc1769808e0732f2fad27"
     private val baseUrl = "https://api.themoviedb.org/3/"
     private val jsonCustom = Json { ignoreUnknownKeys = true }
